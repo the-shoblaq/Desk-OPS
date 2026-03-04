@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-ops-bg: #0a0c10;
+  --color-ops-card: #161b22;
+  --color-ops-border: #30363d;
+  --color-ops-accent: #238636;
+  --color-ops-critical: #da3633;
+  --color-ops-pending: #d29922;
+}
+
+@layer base {
+  body {
+    @apply bg-ops-bg text-gray-200 font-sans antialiased;
+  }
+}
+
+.glass-panel {
+  @apply bg-ops-card border border-ops-border rounded-xl shadow-lg;
+}
+
+.btn-primary {
+  @apply bg-ops-accent hover:opacity-90 text-white px-4 py-2 rounded-lg transition-all font-medium flex items-center gap-2;
+}
+
+.input-field {
+  @apply bg-ops-bg border border-ops-border rounded-lg px-3 py-2 focus:outline-none focus:border-ops-accent transition-all w-full;
+}
